@@ -1,1 +1,3 @@
-записан ред: {'date': '2026-11-28', 'kp_max': 4.0, 'kp_avg': 4.0, 'pressure_hpa': 953.3, 'moon_age_days': 18.22, 'dow': 5, 'accidents': None}
+unexpected Kp format, sample: [{'time_tag': '2026-11-22T00:00:00', 'Kp': 0.67, 'a_running': 3, 'station_count': 8}]
+fetch failed: https://api.open-meteo.com/v1/forecast?latitude=42.6977&longitude=23.3219&current=surface_pressure <urlopen error _ssl.c:1063: The handshake operation timed out>
+записан ред: {'date': '2026-11-29', 'kp_max': None, 'kp_avg': None, 'pressure_hpa': None, 'moon_age_days': 19.16, 'dow': 6, 'accidents': None}
