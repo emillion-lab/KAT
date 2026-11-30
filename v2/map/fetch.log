@@ -1,8 +1,8 @@
 отговор, ключове: ['accidents', 'totalCount', 'returnedCount', 'statistics', 'appliedFilters']
-катастрофи общо: 30281
+катастрофи общо: 30288
 полета на запис: ['bgS2005X', 'bgS2005Y', 'wgS84X', 'wgS84Y', 'diedCount', 'injuredCount', 'participantCount', 'crashType', 'crashDate', 'crashDateTime', 'ptpPlace', 'ptpPlaceCharacteristic', 'ptpRoadClass', 'year', 'region', 'hourOfDay', 'dayOfWeek', 'month', 'latitude', 'longitude', 'municipality', 'location', 'day', 'isMajor', 'tempC', 'precipMm', 'coco', 'weatherType', 'stationId', 'stationName', 'stationDistanceKm', 'allowedSpeedAtLocation', 'streetName', 'weatherStation']
-пример: {"bgS2005X": 362276.47890000045, "bgS2005Y": 4749780.332699999, "wgS84X": 25.760396870303342, "wgS84Y": 3.2768225434415292, "diedCount": 0, "injuredCount": 0, "participantCount": 1, "crashType": 1375, "crashDate": "2025-11-29T00:00:00", "crashDateTime": "2025-11-29T00:05:00", "ptpPlace": 1, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2025, "region": "ГАБРОВО", "hourOfDay": 0, "dayOfWeek": 6, "month": 11, "latitude": 42.88820753, "longitude": 25.3133869, "municipality": "ГАБРОВО", "location": "ГР.ГАБРОВО", "day": 29, "isMajor": false, "tempC": 3.9, "precipMm": 0, "coco": null, "weat
-София: 7797 | дати 2025-11-29 … 2026-11-29 | поле за дата: crashDate
-по месеци: [('2025-11', 36), ('2025-12', 570), ('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 756)]
-PM сензори в София (24ч): 281
-PM история: 54 дни
+пример: {"bgS2005X": 307760.4364, "bgS2005Y": 4806255.5254999995, "wgS84X": 25.270628263325744, "wgS84Y": 2.783108461712302, "diedCount": 0, "injuredCount": 0, "participantCount": 2, "crashType": 1369, "crashDate": "2025-11-30T00:00:00", "crashDateTime": "2025-11-30T00:05:00", "ptpPlace": 2, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2025, "region": "ПЛЕВЕН", "hourOfDay": 0, "dayOfWeek": 7, "month": 11, "latitude": 43.38454977, "longitude": 24.62665875, "municipality": "ПЛЕВЕН", "location": "", "day": 30, "isMajor": false, "tempC": 4.9, "precipMm": 0, "coco": null, "weatherType": 1, "stat
+София: 7810 | дати 2025-11-30 … 2026-11-30 | поле за дата: crashDate
+по месеци: [('2025-11', 22), ('2025-12', 570), ('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 783)]
+PM сензори в София (24ч): 275
+PM история: 55 дни
