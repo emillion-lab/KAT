@@ -174,7 +174,7 @@
     "11_nov": 1.06,
     "12_dec": 1.1
   },
-  "updated": "2026-11-01T12:28:07.165685+00:00",
+  "updated": "2026-12-02T00:51:26.224696+00:00",
   "last_complete_year": 2024,
   "api_sources": {
     "worldbank": {
@@ -182,8 +182,8 @@
       "latest": "2019"
     },
     "who": {
-      "records": 0,
-      "latest": null
+      "records": 4,
+      "latest": "2023"
     },
     "eurostat": {
       "records": 0,
