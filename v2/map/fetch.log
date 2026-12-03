@@ -1,8 +1,8 @@
 отговор, ключове: ['accidents', 'totalCount', 'returnedCount', 'statistics', 'appliedFilters']
-катастрофи общо: 30219
+катастрофи общо: 30067
 полета на запис: ['bgS2005X', 'bgS2005Y', 'wgS84X', 'wgS84Y', 'diedCount', 'injuredCount', 'participantCount', 'crashType', 'crashDate', 'crashDateTime', 'ptpPlace', 'ptpPlaceCharacteristic', 'ptpRoadClass', 'year', 'region', 'hourOfDay', 'dayOfWeek', 'month', 'latitude', 'longitude', 'municipality', 'location', 'day', 'isMajor', 'tempC', 'precipMm', 'coco', 'weatherType', 'stationId', 'stationName', 'stationDistanceKm', 'allowedSpeedAtLocation', 'streetName', 'weatherStation']
-пример: {"bgS2005X": 199573.46219999995, "bgS2005Y": 4859898.368799999, "wgS84X": 24.299818126321675, "wgS84Y": 1.8035808365792794, "diedCount": 0, "injuredCount": 0, "participantCount": 1, "crashType": 1370, "crashDate": "2025-12-01T00:00:00", "crashDateTime": "2025-12-01T00:10:00", "ptpPlace": 1, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2025, "region": "МОНТАНА", "hourOfDay": 0, "dayOfWeek": 1, "month": 12, "latitude": 43.8310604, "longitude": 23.26352095, "municipality": "ЛОМ", "location": "ГР.ЛОМ", "day": 1, "isMajor": false, "tempC": 4.6, "precipMm": 0, "coco": null, "weatherType":
-София: 7788 | дати 2025-12-01 … 2026-11-30 | поле за дата: crashDate
-по месеци: [('2025-12', 570), ('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 783)]
-PM сензори в София (24ч): 276
-PM история: 56 дни
+пример: {"bgS2005X": 175340.55119999964, "bgS2005Y": 4753593.1567, "wgS84X": 24.082527348775834, "wgS84Y": 1.5842879950603215, "diedCount": 0, "injuredCount": 0, "participantCount": 1, "crashType": 1360, "crashDate": "2025-12-03T00:00:00", "crashDateTime": "2025-12-03T01:29:00", "ptpPlace": 2, "ptpPlaceCharacteristic": 5300, "ptpRoadClass": 1122, "year": 2025, "region": "СОФИЙСКА", "hourOfDay": 1, "dayOfWeek": 3, "month": 12, "latitude": 42.86593088, "longitude": 23.02572826, "municipality": "СЛИВНИЦА", "location": "", "day": 3, "isMajor": false, "tempC": 1.6, "precipMm": 0, "coco": null, "weatherType
+София: 7741 | дати 2025-12-03 … 2026-11-30 | поле за дата: crashDate
+по месеци: [('2025-12', 523), ('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 783)]
+PM сензори в София (24ч): 274
+PM история: 57 дни
