@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-08T10:35+03:00",
+ "generated": "2026-12-08T23:16+03:00",
  "source": "KAT · МВР 2015–2025",
  "days": [
   {
    "date": "2026-12-08",
    "car": 4,
    "harm": 4,
-   "car_mult": 1.002,
-   "harm_mult": 0.993,
+   "car_mult": 1.027,
+   "harm_mult": 0.984,
    "rain": 0,
    "snow": 0,
-   "tmin": -5.2,
-   "tmax": 0.4,
-   "vis": 2040
+   "tmin": -4.9,
+   "tmax": 0.6,
+   "vis": 2160
   },
   {
    "date": "2026-12-09",
@@ -22,9 +22,9 @@
    "harm_mult": 0.911,
    "rain": 0,
    "snow": 0,
-   "tmin": -3.9,
-   "tmax": 2.0,
-   "vis": 12580
+   "tmin": -3.6,
+   "tmax": 2.4,
+   "vis": 14160
   },
   {
    "date": "2026-12-10",
@@ -32,23 +32,23 @@
    "harm": 4,
    "car_mult": 1.225,
    "harm_mult": 1.031,
-   "rain": 0.4,
+   "rain": 0,
    "snow": 0,
-   "tmin": -4.1,
-   "tmax": -0.2,
-   "vis": 7220
+   "tmin": -3.6,
+   "tmax": 0.1,
+   "vis": 11580
   },
   {
    "date": "2026-12-11",
    "car": 9,
-   "harm": 6,
-   "car_mult": 1.44,
-   "harm_mult": 1.19,
-   "rain": 0.6,
+   "harm": 4,
+   "car_mult": 1.329,
+   "harm_mult": 1.035,
+   "rain": 0.5,
    "snow": 0,
-   "tmin": -2.6,
-   "tmax": 2.7,
-   "vis": 280
+   "tmin": -3.4,
+   "tmax": 1.8,
+   "vis": 200
   }
  ]
 }
