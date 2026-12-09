@@ -1,8 +1,8 @@
 отговор, ключове: ['accidents', 'totalCount', 'returnedCount', 'statistics', 'appliedFilters']
-катастрофи общо: 30406
+катастрофи общо: 30365
 полета на запис: ['bgS2005X', 'bgS2005Y', 'wgS84X', 'wgS84Y', 'diedCount', 'injuredCount', 'participantCount', 'crashType', 'crashDate', 'crashDateTime', 'ptpPlace', 'ptpPlaceCharacteristic', 'ptpRoadClass', 'year', 'region', 'hourOfDay', 'dayOfWeek', 'month', 'latitude', 'longitude', 'municipality', 'location', 'day', 'isMajor', 'tempC', 'precipMm', 'coco', 'weatherType', 'stationId', 'stationName', 'stationDistanceKm', 'allowedSpeedAtLocation', 'streetName', 'weatherStation']
-пример: {"bgS2005X": 562800.6331000002, "bgS2005Y": 4780016.8619, "wgS84X": 27.566585006350266, "wgS84Y": 5.091450191290396, "diedCount": 0, "injuredCount": 0, "participantCount": 1, "crashType": 1364, "crashDate": "2025-12-08T00:00:00", "crashDateTime": "2025-12-08T00:17:00", "ptpPlace": 2, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2025, "region": "ВАРНА", "hourOfDay": 0, "dayOfWeek": 1, "month": 12, "latitude": 43.170305, "longitude": 27.7726167, "municipality": "ВАРНА", "location": "", "day": 8, "isMajor": false, "tempC": 5.5, "precipMm": 0, "coco": null, "weatherType": 1, "stationId"
-София: 7888 | дати 2025-12-08 … 2026-12-08 | поле за дата: crashDate
-по месеци: [('2025-12', 438), ('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 799), ('2026-12', 216)]
+пример: {"bgS2005X": 199002.63760000002, "bgS2005Y": 4732602.168099999, "wgS84X": 24.294699105046597, "wgS84Y": 1.7984145884807397, "diedCount": 0, "injuredCount": 0, "participantCount": 2, "crashType": 1379, "crashDate": "2025-12-09T00:00:00", "crashDateTime": "2025-12-09T01:00:00", "ptpPlace": 1, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2025, "region": "СОФИЯ", "hourOfDay": 1, "dayOfWeek": 2, "month": 12, "latitude": 42.68697129, "longitude": 23.32596244, "municipality": "СТОЛИЧНА", "location": "ГР.СОФИЯ", "day": 9, "isMajor": false, "tempC": 4.4, "precipMm": 0, "coco": null, "weather
+София: 7875 | дати 2025-12-09 … 2026-12-09 | поле за дата: crashDate
+по месеци: [('2025-12', 417), ('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 799), ('2026-12', 224)]
 PM сензори в София (24ч): 277
-PM история: 61 дни
+PM история: 62 дни
