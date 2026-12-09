@@ -1,5 +1,10 @@
 Backfill: 3 дни, 1 прозореца, 4 заявки
 SDVR: 12 бюлетина в листинга
+  SDVR no-parse 2026-12-08: len=212036 occ=5
+    TAIL: обстановка 09-12-2026 Информация за състоянието на републиканските пътища към 17:30 часа на 08.12.2026 г. &nbsp; СЪСТОЯНИЕ НА АВТОМАГИСТРАЛИТЕ: A-1 Автомагистрала "Тракия" Област София Движението по път АМ "Тракия" - посока Бургас (Веринско - Ихтиман) е с временно ограничение на скоростта до 100 км/ч поради полагане на пътна маркировка. Положена временна маркировка. Движението се регулира от пътни знаци. Срок до 30.06.2027 г. Движението по път АМ "Тракия" - посока Бургас (Ихтиман - Мирово) се ос
+    ATTACH: /upload/210391/Logo_MVR_transparent.png
+    IFRAME: /maps/index.html?lat=42.68275660443&amp;lng=23.368463468189&amp;zoom=17
+    IFRAME: https:/maps/index.html?lat=42.68275660443&amp;lng=23.368463468189&amp;zoom=17
   SDVR no-parse 2026-12-07: len=210762 occ=5
     TAIL: обстановка 08-12-2026 Информация за състоянието на републиканските пътища към 17:30 часа на 07.12.2026 г. &nbsp; СЪСТОЯНИЕ НА АВТОМАГИСТРАЛИТЕ: A-1 Автомагистрала "Тракия" Област София Движението по път АМ "Тракия" - посока Бургас (Веринско - Ихтиман) е с временно ограничение на скоростта до 100 км/ч поради полагане на пътна маркировка. Положена временна маркировка. Движението се регулира от пътни знаци. Срок до 30.06.2027 г. Движението по път АМ "Тракия" - посока Бургас (Ихтиман - Мирово) се ос
     ATTACH: /upload/210391/Logo_MVR_transparent.png
@@ -10,16 +15,17 @@ SDVR: 12 бюлетина в листинга
     ATTACH: /upload/210391/Logo_MVR_transparent.png
     IFRAME: /maps/index.html?lat=42.68275660443&amp;lng=23.368463468189&amp;zoom=17
     IFRAME: https:/maps/index.html?lat=42.68275660443&amp;lng=23.368463468189&amp;zoom=17
+  fetch fail https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3FTLUNDSVROeFpZY: HTTP Error 429: Too Many Requests
+  fetch fail https://news.google.com/rss/articles/CBMijgFBVV95cUxOa09aMTdHQmswdUVlb: HTTP Error 429: Too Many Requests
+  + 2026-12-08: ПТП=None София_леки=None загинали=1 | Един загинал и 13 ранени при катастрофи за денонощие - Fakti.bg
+  fetch fail https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OX1hCSUx5OEZYdHUzd: HTTP Error 429: Too Many Requests
   fetch fail https://news.google.com/rss/articles/CBMisgFBVV95cUxOMGY5RTBvbHhSaENoS: HTTP Error 429: Too Many Requests
-  + 2026-12-07: ПТП=None София_леки=None загинали=2 | МВР: 2 загинали и 19 ранени при катастрофи, още една жертва на пожар з
+  fetch fail https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEpPY1Q2SnY3RDNmQ: HTTP Error 429: Too Many Requests
   fetch fail https://news.google.com/rss/articles/CBMiXEFVX3lxTE56a2l0Y1o0RnNFX2dwY: HTTP Error 429: Too Many Requests
-  fetch fail https://news.google.com/rss/articles/CBMilwFBVV95cUxNa09NQlpfcGtyYWdvM: HTTP Error 429: Too Many Requests
+  fetch fail https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVXFoRS1lOUFFbW5Bb: HTTP Error 429: Too Many Requests
   fetch fail https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmNsZHFFV3dLNTV5M: HTTP Error 429: Too Many Requests
-  fetch fail https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1ZrbGJFLWU1UDBfQ: HTTP Error 429: Too Many Requests
-  fetch fail https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmVRaDR2VkdKVGJqc: HTTP Error 429: Too Many Requests
-  fetch fail https://news.google.com/rss/articles/CBMigwFBVV95cUxOLU9Vbjg4NVpUeU5RM: HTTP Error 429: Too Many Requests
   fetch fail https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFk3a0FBTzdxLXdIS: HTTP Error 429: Too Many Requests
-  fetch fail https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGJDN1l1bW9XdlN1N: HTTP Error 429: Too Many Requests
+  fetch fail https://news.google.com/rss/articles/CBMiigFBVV95cUxPeU1BMHJPd1JPdlFaW: HTTP Error 429: Too Many Requests
   fetch fail https://news.google.com/rss/articles/CBMi0wJBVV95cUxORFZfUWs5aUE4WXVYd: HTTP Error 429: Too Many Requests
   fetch fail https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzZ3Z6Q0NkdW82WE1XN: HTTP Error 429: Too Many Requests
-Готово: 1 нови дни, общо 167
+Готово: 1 нови дни, общо 168
