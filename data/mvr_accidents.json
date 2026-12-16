@@ -1,12 +1,23 @@
 {
-  "updated": "2026-12-16T05:09:40.562455+03:00",
+  "updated": "2026-12-16T19:59:21.272737+03:00",
   "status": "live_news",
   "source": "Google News RSS — дневни МВР справки (backfill v5)",
   "note": "Дневен брой от новинарски RSS (МВР справка), автоматично парснат.",
   "mvr_frozen_since": "2026-05-05",
   "mvr_news_url": "https://boulevardbulgaria.bg/articles/martin-atanasov-mvr-tihomalkom-sprya-kartata-s-danni-za-ptp",
-  "days_count": 174,
+  "days_count": 175,
   "days": [
+    {
+      "date": "2026-12-15",
+      "source": "news",
+      "ptp": null,
+      "dead": 469,
+      "injured": null,
+      "serious": null,
+      "light": null,
+      "sofia_light": null,
+      "headline": "ЧЕРНА СТАТИСТИКА! 469 загинали на пътя от началото на годината, двама души загинаха при пожари за денонощие - ПИРИНСКО - НОВИНИ ОТ ЮГОЗАПАДНА БЪЛГАРИЯ"
+    },
     {
       "date": "2026-12-14",
       "source": "news",
