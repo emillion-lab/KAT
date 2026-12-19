@@ -1,12 +1,23 @@
 {
-  "updated": "2026-12-18T15:25:51.921823+03:00",
+  "updated": "2026-12-19T14:48:42.230588+03:00",
   "status": "live_news",
   "source": "Google News RSS — дневни МВР справки (backfill v5)",
   "note": "Дневен брой от новинарски RSS (МВР справка), автоматично парснат.",
   "mvr_frozen_since": "2026-05-05",
   "mvr_news_url": "https://boulevardbulgaria.bg/articles/martin-atanasov-mvr-tihomalkom-sprya-kartata-s-danni-za-ptp",
-  "days_count": 177,
+  "days_count": 178,
   "days": [
+    {
+      "date": "2026-12-18",
+      "source": "news",
+      "ptp": null,
+      "dead": null,
+      "injured": 2,
+      "serious": null,
+      "light": null,
+      "sofia_light": null,
+      "headline": "Двама души са пострадали при пожари през изминалото денонощие - Утро Русе"
+    },
     {
       "date": "2026-12-17",
       "source": "news",
