@@ -1,54 +1,54 @@
 {
- "generated": "2026-12-21T17:55+03:00",
+ "generated": "2026-12-22T01:30+03:00",
  "source": "KAT · МВР 2015–2025",
  "days": [
   {
-   "date": "2026-12-21",
-   "car": 8,
-   "harm": 5,
-   "car_mult": 1.23,
-   "harm_mult": 1.06,
-   "rain": 0.2,
-   "snow": 0,
-   "tmin": -2.5,
-   "tmax": 8.5,
-   "vis": 22260
-  },
-  {
    "date": "2026-12-22",
    "car": 9,
-   "harm": 8,
-   "car_mult": 1.379,
-   "harm_mult": 1.282,
-   "rain": 0.8,
+   "harm": 7,
+   "car_mult": 1.416,
+   "harm_mult": 1.241,
+   "rain": 1.1,
    "snow": 0,
-   "tmin": 1.5,
+   "tmin": 1.8,
    "tmax": 10.5,
-   "vis": 260
+   "vis": 220
   },
   {
    "date": "2026-12-23",
    "car": 10,
    "harm": 10,
-   "car_mult": 1.673,
-   "harm_mult": 1.494,
-   "rain": 0,
+   "car_mult": 1.742,
+   "harm_mult": 1.509,
+   "rain": 0.5,
    "snow": 0,
-   "tmin": 1.6,
-   "tmax": 8.2,
-   "vis": 140
+   "tmin": 1.7,
+   "tmax": 6.8,
+   "vis": 120
   },
   {
    "date": "2026-12-24",
-   "car": 4,
+   "car": 6,
    "harm": 2,
-   "car_mult": 1.013,
-   "harm_mult": 0.819,
-   "rain": 3.2,
+   "car_mult": 1.08,
+   "harm_mult": 0.854,
+   "rain": 7.3,
    "snow": 0,
-   "tmin": 2.9,
-   "tmax": 6.5,
-   "vis": 4440
+   "tmin": 3.4,
+   "tmax": 6.9,
+   "vis": 4300
+  },
+  {
+   "date": "2026-12-25",
+   "car": 2,
+   "harm": 1,
+   "car_mult": 0.87,
+   "harm_mult": 0.708,
+   "rain": 4.3,
+   "snow": 0,
+   "tmin": 3.2,
+   "tmax": 6.2,
+   "vis": 1020
   }
  ]
 }
