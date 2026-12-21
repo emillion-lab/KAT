@@ -1,8 +1,8 @@
 отговор, ключове: ['accidents', 'totalCount', 'returnedCount', 'statistics', 'appliedFilters']
-катастрофи общо: 29529
+катастрофи общо: 29443
 полета на запис: ['bgS2005X', 'bgS2005Y', 'wgS84X', 'wgS84Y', 'diedCount', 'injuredCount', 'participantCount', 'crashType', 'crashDate', 'crashDateTime', 'ptpPlace', 'ptpPlaceCharacteristic', 'ptpRoadClass', 'year', 'region', 'hourOfDay', 'dayOfWeek', 'month', 'latitude', 'longitude', 'municipality', 'location', 'day', 'isMajor', 'tempC', 'precipMm', 'coco', 'weatherType', 'stationId', 'stationName', 'stationDistanceKm', 'allowedSpeedAtLocation', 'streetName', 'weatherStation']
-пример: {"bgS2005X": 227358.52840000018, "bgS2005Y": 4607606.4879, "wgS84X": 24.549024520259124, "wgS84Y": 2.055082244140435, "diedCount": 0, "injuredCount": 0, "participantCount": 2, "crashType": 1370, "crashDate": "2025-12-20T00:00:00", "crashDateTime": "2025-12-20T01:40:00", "ptpPlace": 1, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2025, "region": "БЛАГОЕВГРАД", "hourOfDay": 1, "dayOfWeek": 6, "month": 12, "latitude": 41.57364745, "longitude": 23.72988321, "municipality": "ГОЦЕ ДЕЛЧЕВ", "location": "ГР.ГОЦЕ ДЕЛЧЕВ", "day": 20, "isMajor": false, "tempC": 0.9, "precipMm": 0, "coco": null
-София: 7663 | дати 2025-12-20 … 2026-12-09 | поле за дата: crashDate
-по месеци: [('2025-12', 205), ('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 799), ('2026-12', 224)]
-PM сензори в София (24ч): 285
-PM история: 71 дни
+пример: {"bgS2005X": 315934.4949000003, "bgS2005Y": 4691501.070699999, "wgS84X": 25.34403575591883, "wgS84Y": 2.8571349089426925, "diedCount": 0, "injuredCount": 1, "participantCount": 1, "crashType": 1365, "crashDate": "2025-12-21T00:00:00", "crashDateTime": "2025-12-21T02:30:00", "ptpPlace": 2, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2025, "region": "ПЛОВДИВ", "hourOfDay": 2, "dayOfWeek": 7, "month": 12, "latitude": 42.35400203, "longitude": 24.76508277, "municipality": "КАЛОЯНОВО", "location": "", "day": 21, "isMajor": true, "tempC": 5.5, "precipMm": 0, "coco": null, "weatherType": 
+София: 7640 | дати 2025-12-21 … 2026-12-09 | поле за дата: crashDate
+по месеци: [('2025-12', 182), ('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 799), ('2026-12', 224)]
+PM сензори в София (24ч): 282
+PM история: 72 дни
