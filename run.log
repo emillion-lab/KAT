@@ -1,2 +1,2 @@
-unexpected Kp format, sample: [{'time_tag': '2026-12-14T00:00:00', 'Kp': 2.67, 'a_running': 12, 'station_count': 8}]
-записан ред: {'date': '2026-12-21', 'kp_max': None, 'kp_avg': None, 'pressure_hpa': 952.7, 'moon_age_days': 11.57, 'dow': 0, 'accidents': None}
+unexpected Kp format, sample: [{'time_tag': '2026-12-15T00:00:00', 'Kp': 2.0, 'a_running': 7, 'station_count': 8}]
+записан ред: {'date': '2026-12-22', 'kp_max': None, 'kp_avg': None, 'pressure_hpa': 944.5, 'moon_age_days': 12.66, 'dow': 1, 'accidents': None}
