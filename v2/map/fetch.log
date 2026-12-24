@@ -1,8 +1,8 @@
 отговор, ключове: ['accidents', 'totalCount', 'returnedCount', 'statistics', 'appliedFilters']
-катастрофи общо: 29266
+катастрофи общо: 29171
 полета на запис: ['bgS2005X', 'bgS2005Y', 'wgS84X', 'wgS84Y', 'diedCount', 'injuredCount', 'participantCount', 'crashType', 'crashDate', 'crashDateTime', 'ptpPlace', 'ptpPlaceCharacteristic', 'ptpRoadClass', 'year', 'region', 'hourOfDay', 'dayOfWeek', 'month', 'latitude', 'longitude', 'municipality', 'location', 'day', 'isMajor', 'tempC', 'precipMm', 'coco', 'weatherType', 'stationId', 'stationName', 'stationDistanceKm', 'allowedSpeedAtLocation', 'streetName', 'weatherStation']
-пример: {"bgS2005X": 306161.9165000003, "bgS2005Y": 4808143.978499999, "wgS84X": 25.256273762347725, "wgS84Y": 2.7686319536235984, "diedCount": 0, "injuredCount": 0, "participantCount": 1, "crashType": 1375, "crashDate": "2025-12-23T00:00:00", "crashDateTime": "2025-12-23T01:50:00", "ptpPlace": 1, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2025, "region": "ПЛЕВЕН", "hourOfDay": 1, "dayOfWeek": 2, "month": 12, "latitude": 43.4011283, "longitude": 24.6062717, "municipality": "ПЛЕВЕН", "location": "ГР.ПЛЕВЕН", "day": 23, "isMajor": false, "tempC": 3.5, "precipMm": 0, "coco": null, "weatherTy
-София: 7594 | дати 2025-12-23 … 2026-12-09 | поле за дата: crashDate
-по месеци: [('2025-12', 136), ('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 799), ('2026-12', 224)]
-PM сензори в София (24ч): 283
-PM история: 74 дни
+пример: {"bgS2005X": 194766.84030000027, "bgS2005Y": 4812363.3718, "wgS84X": 24.256714359210466, "wgS84Y": 1.7600794232137276, "diedCount": 0, "injuredCount": 0, "participantCount": 3, "crashType": 1368, "crashDate": "2025-12-29T00:00:00", "crashDateTime": "2025-12-29T17:07:00", "ptpPlace": 1, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2025, "region": "МОНТАНА", "hourOfDay": 17, "dayOfWeek": 1, "month": 12, "latitude": 43.40201515, "longitude": 23.23067842, "municipality": "МОНТАНА", "location": "ГР.МОНТАНА", "day": 29, "isMajor": false, "tempC": 5, "precipMm": 0, "coco": null, "weatherTy
+София: 7572 | дати 2025-12-24 … 2026-12-09 | поле за дата: crashDate
+по месеци: [('2025-12', 114), ('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 799), ('2026-12', 224)]
+PM сензори в София (24ч): 282
+PM история: 75 дни
