@@ -1377,7 +1377,16 @@
       "moon_age_days": 16.59,
       "dow": 5,
       "accidents": null
+    },
+    {
+      "date": "2026-12-27",
+      "kp_max": null,
+      "kp_avg": null,
+      "pressure_hpa": 957.9,
+      "moon_age_days": 17.57,
+      "dow": 6,
+      "accidents": null
     }
   ],
-  "updated": "2026-12-26T00:58:08.802057+00:00"
+  "updated": "2026-12-27T00:24:32.110590+00:00"
 }
