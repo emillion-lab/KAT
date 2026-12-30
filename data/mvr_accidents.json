@@ -1,12 +1,23 @@
 {
-  "updated": "2026-12-29T17:51:38.542683+03:00",
+  "updated": "2026-12-30T16:59:16.609080+03:00",
   "status": "live_news",
   "source": "Google News RSS — дневни МВР справки (backfill v5)",
   "note": "Дневен брой от новинарски RSS (МВР справка), автоматично парснат.",
   "mvr_frozen_since": "2026-05-05",
   "mvr_news_url": "https://boulevardbulgaria.bg/articles/martin-atanasov-mvr-tihomalkom-sprya-kartata-s-danni-za-ptp",
-  "days_count": 188,
+  "days_count": 189,
   "days": [
+    {
+      "date": "2026-12-29",
+      "source": "news",
+      "ptp": null,
+      "dead": 1,
+      "injured": 18,
+      "serious": 13,
+      "light": null,
+      "sofia_light": null,
+      "headline": "18 души са пострадали при катастрофи през последното денонощие - www.24chasa.bg"
+    },
     {
       "date": "2026-12-28",
       "source": "news",
