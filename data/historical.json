@@ -174,12 +174,12 @@
     "11_nov": 1.06,
     "12_dec": 1.1
   },
-  "updated": "2026-12-02T00:51:26.224696+00:00",
+  "updated": "2027-01-01T14:18:54.932063+00:00",
   "last_complete_year": 2024,
   "api_sources": {
     "worldbank": {
-      "records": 10,
-      "latest": "2019"
+      "records": 0,
+      "latest": null
     },
     "who": {
       "records": 4,
