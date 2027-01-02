@@ -1,8 +1,8 @@
 отговор, ключове: ['accidents', 'totalCount', 'returnedCount', 'statistics', 'appliedFilters']
-катастрофи общо: 28546
+катастрофи общо: 28514
 полета на запис: ['bgS2005X', 'bgS2005Y', 'wgS84X', 'wgS84Y', 'diedCount', 'injuredCount', 'participantCount', 'crashType', 'crashDate', 'crashDateTime', 'ptpPlace', 'ptpPlaceCharacteristic', 'ptpRoadClass', 'year', 'region', 'hourOfDay', 'dayOfWeek', 'month', 'latitude', 'longitude', 'municipality', 'location', 'day', 'isMajor', 'tempC', 'precipMm', 'coco', 'weatherType', 'stationId', 'stationName', 'stationDistanceKm', 'allowedSpeedAtLocation', 'streetName', 'weatherStation']
-пример: {"bgS2005X": 238193.5251000002, "bgS2005Y": 4747327.3736000005, "wgS84X": 24.646225010037902, "wgS84Y": 2.1531726248699097, "diedCount": 0, "injuredCount": 0, "participantCount": 1, "crashType": 1375, "crashDate": "2026-01-01T00:00:00", "crashDateTime": "2026-01-01T00:01:00", "ptpPlace": 2, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2026, "region": "СОФИЙСКА", "hourOfDay": 0, "dayOfWeek": 4, "month": 1, "latitude": 42.83371167, "longitude": 23.79673333, "municipality": "БОТЕВГРАД", "location": "", "day": 1, "isMajor": false, "tempC": -6.1, "precipMm": 0, "coco": null, "weatherType
-София: 7458 | дати 2026-01-01 … 2026-12-09 | поле за дата: crashDate
-по месеци: [('2026-01', 599), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 799), ('2026-12', 224)]
-PM сензори в София (24ч): 280
-PM история: 83 дни
+пример: {"bgS2005X": 464678.87509999983, "bgS2005Y": 4703649.6943, "wgS84X": 26.681728969333207, "wgS84Y": 4.20395481073037, "diedCount": 0, "injuredCount": 0, "participantCount": 1, "crashType": 1364, "crashDate": "2026-01-02T00:00:00", "crashDateTime": "2026-01-02T01:45:00", "ptpPlace": 2, "ptpPlaceCharacteristic": 0, "ptpRoadClass": 0, "year": 2026, "region": "ЯМБОЛ", "hourOfDay": 1, "dayOfWeek": 5, "month": 1, "latitude": 42.4843941, "longitude": 26.57023272, "municipality": "ЯМБОЛ", "location": "", "day": 2, "isMajor": false, "tempC": -5, "precipMm": 0, "coco": null, "weatherType": 1, "stationId"
+София: 7453 | дати 2026-01-02 … 2026-12-09 | поле за дата: crashDate
+по месеци: [('2026-01', 594), ('2026-02', 734), ('2026-03', 622), ('2026-04', 648), ('2026-05', 774), ('2026-06', 572), ('2026-07', 628), ('2026-08', 532), ('2026-09', 581), ('2026-10', 745), ('2026-11', 799), ('2026-12', 224)]
+PM сензори в София (24ч): 278
+PM история: 84 дни
